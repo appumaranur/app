@@ -1,2 +1,2 @@
 import streamlit as st
-st.title("my first stramlite app")
+st.title("my first streamlit app 💫⭐ ")
